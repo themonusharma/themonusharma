@@ -4,7 +4,7 @@
 
 <br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=monusharmaaaa&color=00FF9C&style=for-the-badge&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=themonusharma&color=00FF9C&style=for-the-badge&label=PROFILE+VIEWS)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-Monu_Sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/monusharmaaaa/)
 ![Patent](https://img.shields.io/badge/PATENT-%236452032-FFD700?style=for-the-badge&logo=hackthebox&logoColor=black)
 
@@ -25,8 +25,6 @@
 </table>
 
 <br>
-
-<img src="https://githubusercontent.com" width="100%">
 
 ## ⚔️ `class MonuSharma(Engineer):`
 
@@ -171,12 +169,12 @@ Deterministic eval suite that catches regressions before deploy — no more "it 
 ## 📈 Telemetry
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=monusharmaaaa&show_icons=true&theme=radical&hide_border=true&count_private=true" height="165" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=monusharmaaaa&theme=radical&hide_border=true" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=themonusharma&show_icons=true&theme=radical&hide_border=true&count_private=true" height="165" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=themonusharma&theme=radical&hide_border=true" height="165" />
 </div>
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=monusharmaaaa&layout=compact&theme=radical&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=themonusharma&layout=compact&theme=radical&hide_border=true" />
 </div>
 
 <br>
@@ -188,6 +186,6 @@ Deterministic eval suite that catches regressions before deploy — no more "it 
 ```
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/monusharmaaaa/)
-[![Email](https://img.shields.io/badge/EMAIL-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:youremail@example.com)
+[![Email](https://img.shields.io/badge/EMAIL-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:themonusharmaa@gmail.com)
 
 </div>
