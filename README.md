@@ -1,51 +1,77 @@
 <!-- Animated Typing Header -->
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&pause=1000&color=2EC866&center=true&vCenter=true&width=600&lines=Generative+AI+%26+LLMOps+Engineer;Building+Autonomous+Agents%2C+Not+API+Wrappers;Multi-Agent+Orchestration+%7C+RAG+Pipelines;Patent+Holder+%E2%80%94+Wearable+MedTech" alt="Typing SVG" />
+  <a href="https://git.io">
+    <img src="https://demolab.com" alt="Typing SVG" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/monusharmaaaa/">
-    <img src="https://img.shields.io/badge/LinkedIn-Monu%20Sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://linkedin.com">
+    <img src="https://shields.io" />
   </a>
-  <img src="https://img.shields.io/badge/Patent-%236452032-FFD700?style=for-the-badge&logo=hackthebox&logoColor=black" />
-  <img src="https://img.shields.io/badge/Focus-Agentic%20AI-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
-  <img src="https://img.shields.io/badge/Status-Shipping-blueviolet?style=for-the-badge&logo=rocket&logoColor=white" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io★_Python-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
+  <img src="https://shields.io" />
 </p>
 
-<p align="center">
-  <b>🏆 Patent #6452032 — Wearable Medical Device for Remote Health Tracking</b>
-</p>
+<img src="https://githubusercontent.com" width="100%">
 
----
+### 🧠 Engineering Philosophy
 
-### 🧠 Engineering Philosophy & Identity
-
-\`\`\`python
+```python
 class MonuSharma:
     def __init__(self):
         self.role = "Generative AI & LLMOps Engineer"
-        self.core_focus = [
+        self.focus = [
             "Autonomous Multi-Agent Orchestration (LangGraph)",
             "Hybrid Search & Self-Correcting RAG Pipelines",
             "Context Engineering & Deterministic LLM Evals",
-            "Containerized AI Microservices (FastAPI + Docker + K8s)"
-        ]
-        self.innovation = "Patent #6452032 — Wearable Medical Device for Remote Health Tracking"
-        self.leadership = [
-            "Ex-President @ XD-CODE CLUB",
-            "Ex-President @ Entrepreneurship Club",
-            "Vice President @ Rotaract Club (SRGOC)"
+            "Containerized AI Microservices (FastAPI • Docker • K8s)"
         ]
 
-    def build_philosophy(self):
+    def philosophy(self):
         return "Ship reliable, cost-effective AI systems — not fragile API wrappers."
+```
 
-me = MonuSharma()
-print(me.build_philosophy())
-\`\`\`
+<img src="https://githubusercontent.com" width="100%">
 
----
+### 🏆 Key Highlights, Innovation & Leadership
 
-##
+<div align="center">
+
+| Category | Achievement & Impact |
+| :--- | :--- |
+| 💡 **Granted Patent** | **Patent #6452032** — *Wearable Medical Device for Remote Patient Health Tracking* |
+| 🎖️ **Leadership Roles** | **Ex-Vice President** @ **Rotaract Club (SRGOC)** • **Ex-President** @ **XD-CODE CLUB** & **Entrepreneurship Club** |
+| 🌍 **Global & Academic** | **Student Coordinator** (International Conference) • **Academic Topper** (2nd & 3rd Sem) • **5★ Python** (HackerRank) |
+| 🏅 **Honors & Awards** | **The Exemplary Leader Award** • **Best Speaker Award** • **Active Open-Source Contributor** |
+
+</div>
+
+<img src="https://githubusercontent.com" width="100%">
+
+### ⚡ Tech Arsenal
+
+<div align="center">
+
+| Domain | Technologies & Frameworks |
+| :--- | :--- |
+| **Agentic AI & Orchestration** | ![LangGraph](https://shields.io) ![LangChain](https://shields.io) ![Google ADK](https://shields.io) ![Multi-Agent](https://shields.io) |
+| **RAG & Context Engineering** | ![Hybrid Search](https://shields.io) ![Qdrant](https://shields.io) ![FAISS](https://shields.io) ![Reranking](https://shields.io) |
+| **LLMOps, Backend & Cloud** | ![Python](https://shields.io) ![FastAPI](https://shields.io) ![Docker](https://shields.io) ![Kubernetes](https://shields.io) ![GitHub Actions](https://shields.io) |
+| **Evaluation & Languages** | ![LLM Evals](https://shields.io) ![C++](https://shields.io) ![SQL](https://shields.io) |
+
+</div>
+
+<img src="https://githubusercontent.com" width="100%">
+
+### 📈 GitHub Telemetry & Impact
+
+<div align="center">
+  <img src="https://vercel.app" height="170" />
+  <img src="https://herokuapp.com" height="170" />
+</div>
+
+<div align="center">
+  <img src="https://vercel.app" />
+</div>
